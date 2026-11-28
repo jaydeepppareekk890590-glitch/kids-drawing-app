@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Drawing &amp; Fun</string>
+    <string name="canvas">Drawing canvas</string>
+    <string name="import_image">Import image</string>
+    <string name="save_image">Save PNG</string>
+    <string name="brush">Brush</string>
+    <string name="eraser">Eraser</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="new_canvas">New</string>
+    <string name="new_title">Start a new canvas?</string>
+    <string name="new_message">This replaces the current draft. Save a PNG first if you want to keep a copy.</string>
+    <string name="brush_size">Brush size</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Try again</string>
+    <string name="loading">Opening your draft…</string>
+    <string name="importing">Opening image…</string>
+    <string name="saving">Saving PNG…</string>
+    <string name="saved_gallery">Saved to Pictures/DrawingAndFun.</string>
+    <string name="saved_file">PNG saved.</string>
+    <string name="load_error">Couldn’t read the saved draft. Try again or explicitly start a new canvas.</string>
+    <string name="draft_error">Couldn’t keep the draft. Save a PNG before closing.</string>
+    <string name="import_error">Couldn’t open this image. Your current drawing is unchanged.</string>
+    <string name="save_error">Couldn’t save the PNG. Your drawing is still here; please try again.</string>
+    <string name="drawing_limit">Drawing limit reached. Save a PNG and start a new canvas to continue.</string>
+</resources>
